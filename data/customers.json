@@ -1,0 +1,34 @@
+[
+  {
+    "id": "ethan_walker",
+    "name": "Ethan Walker",
+    "customer_type": "amateur_rally_racer",
+    "personality": "perfectionist",
+    "driving_style": "precision",
+    "workshop_loyalty": 20
+  },
+  {
+    "id": "liam_carter",
+    "name": "Liam Carter",
+    "customer_type": "amateur_rally_racer",
+    "personality": "technical",
+    "driving_style": "smooth",
+    "workshop_loyalty": 15
+  },
+  {
+    "id": "jake_thompson",
+    "name": "Jake Thompson",
+    "customer_type": "amateur_drag_racer",
+    "personality": "aggressive",
+    "driving_style": "attack",
+    "workshop_loyalty": 10
+  },
+  {
+    "id": "mason_price",
+    "name": "Mason Price",
+    "customer_type": "amateur_drag_racer",
+    "personality": "friendly",
+    "driving_style": "attack",
+    "workshop_loyalty": 25
+  }
+]

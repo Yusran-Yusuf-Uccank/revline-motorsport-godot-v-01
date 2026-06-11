@@ -1,0 +1,29 @@
+[
+  {
+    "id": "local_rally",
+    "name": "Local Rally",
+    "discipline": "Rally",
+    "start_month": 1,
+    "end_month": 12,
+    "entry_fee": 1000,
+    "reward_cash": 9000,
+    "reward_rp": 30,
+    "reward_rep": 10,
+    "win_score": 75,
+    "required_stats": {
+      "offroad": 110,
+      "suspension": 90
+    },
+    "required_part_categories": [
+      "Suspension",
+      "Tire"
+    ],
+    "result_weights": {
+      "offroad": 0.4,
+      "reliability": 0.25,
+      "cooling": 0.15,
+      "power": 0.1,
+      "weight": 0.1
+    }
+  }
+]

@@ -1,0 +1,99 @@
+[
+  {
+    "id": "amateur_rally_racer",
+    "name": "Amateur Rally Racer",
+    "car_id": "thunder_evo",
+    "description": "Rally beginner wants high offroad setup for local stages.",
+    "cash_reward": 7000,
+    "rp_reward": 22,
+    "knowledge_reward": {
+      "rally": 6,
+      "suspension": 4,
+      "ecu": 4
+    },
+    "target_stats": {
+      "offroad": 120,
+      "suspension": 95
+    },
+    "recommended_parts": [
+      "rally_ecu",
+      "rally_suspension",
+      "gravel_tire"
+    ],
+    "dialogue_feedback": {
+      "perfect": [
+        "Wow, this setup is exactly what I needed for the rally season!",
+        "The car feels incredibly stable on gravel. Excellent work!",
+        "This offroad build exceeded my expectations. Fantastic job!"
+      ],
+      "good": [
+        "Great work. The car feels much more stable on loose surfaces.",
+        "This setup matches my rally needs pretty well.",
+        "I am happy with the offroad improvements."
+      ],
+      "average": [
+        "Not bad, but I think the gravel setup still needs more work.",
+        "The car feels better offroad, but not quite what I expected.",
+        "It works, but I was hoping for more stability."
+      ],
+      "bad": [
+        "I am not very satisfied with this rally setup.",
+        "The car does not feel ready for gravel stages.",
+        "This is not really the offroad setup I asked for."
+      ],
+      "terrible": [
+        "Sorry, but this is far from what I needed for rally.",
+        "The setup does not match my offroad requirements at all.",
+        "I am disappointed. The car still feels unstable on gravel."
+      ]
+    }
+  },
+  {
+    "id": "amateur_drag_racer",
+    "name": "Amateur Drag Racer",
+    "car_id": "falcon_rs",
+    "description": "Drag racer wants better launch and power.",
+    "cash_reward": 6000,
+    "rp_reward": 18,
+    "knowledge_reward": {
+      "drag": 6,
+      "engine": 4,
+      "ecu": 3
+    },
+    "target_stats": {
+      "launch": 80,
+      "power": 180
+    },
+    "recommended_parts": [
+      "drag_ecu",
+      "race_piston"
+    ],
+    "dialogue_feedback": {
+      "perfect": [
+        "The launch feels incredible. This is exactly what I needed!",
+        "Acceleration is sharp and the car pulls hard in a straight line. Excellent work!",
+        "This drag setup exceeded my expectations. Fantastic job!"
+      ],
+      "good": [
+        "Great work. The car launches much better now.",
+        "This setup matches my straight-line needs pretty well.",
+        "I am happy with the acceleration improvements."
+      ],
+      "average": [
+        "Not bad, but I think the launch could still be stronger.",
+        "The car feels faster, but not quite what I expected.",
+        "It works, but I was hoping for more straight-line speed."
+      ],
+      "bad": [
+        "I am not very satisfied with this drag setup.",
+        "The car does not feel ready for the strip.",
+        "This is not really the launch setup I asked for."
+      ],
+      "terrible": [
+        "Sorry, but this is far from what I needed for drag racing.",
+        "The setup does not match my acceleration requirements at all.",
+        "I am disappointed. The car still feels slow off the line."
+      ]
+    }
+  }
+]

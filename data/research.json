@@ -1,0 +1,42 @@
+[
+  {
+    "id": "sport_ecu",
+    "name": "Sport ECU Mapping",
+    "description": "Unlocks ECU tuning focused on power and road performance.",
+    "rp_cost": 30,
+    "duration_hours": 24,
+    "unlocks_parts": ["sport_ecu"]
+  },
+  {
+    "id": "rally_ecu",
+    "name": "Rally ECU Mapping",
+    "description": "Unlocks ECU tuning focused on offroad control and reliability.",
+    "rp_cost": 50,
+    "duration_hours": 48,
+    "unlocks_parts": ["rally_ecu"]
+  },
+  {
+    "id": "drag_ecu",
+    "name": "Drag ECU Mapping",
+    "description": "Unlocks ECU tuning focused on launch and straight-line power.",
+    "rp_cost": 45,
+    "duration_hours": 36,
+    "unlocks_parts": ["drag_ecu"]
+  },
+  {
+    "id": "forged_piston",
+    "name": "Forged Piston",
+    "description": "Unlocks stronger pistons for reliable engine power upgrades.",
+    "rp_cost": 60,
+    "duration_hours": 48,
+    "unlocks_parts": ["forged_piston", "race_piston"]
+  },
+  {
+    "id": "rally_suspension",
+    "name": "Rally Suspension",
+    "description": "Unlocks suspension and tire setup options for rough surfaces.",
+    "rp_cost": 50,
+    "duration_hours": 48,
+    "unlocks_parts": ["rally_suspension", "race_suspension", "gravel_tire"]
+  }
+]

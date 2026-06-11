@@ -1,0 +1,168 @@
+[
+  {
+    "id": "sport_ecu",
+    "name": "Sport ECU",
+    "category": "ECU",
+    "price": 3500,
+    "required_research": "sport_ecu",
+    "stat_modifiers": {
+      "power": 15,
+      "torque": 10,
+      "speed": 8
+    },
+    "tags": [
+      "sport"
+    ],
+    "slot": "ecu"
+  },
+  {
+    "id": "rally_ecu",
+    "name": "Rally ECU",
+    "category": "ECU",
+    "price": 4200,
+    "required_research": "rally_ecu",
+    "stat_modifiers": {
+      "offroad": 25,
+      "reliability": 10,
+      "cooling": 5,
+      "power": -5
+    },
+    "tags": [
+      "rally",
+      "offroad"
+    ],
+    "slot": "ecu"
+  },
+  {
+    "id": "drag_ecu",
+    "name": "Drag ECU",
+    "category": "ECU",
+    "price": 5000,
+    "required_research": "drag_ecu",
+    "stat_modifiers": {
+      "launch": 25,
+      "power": 15,
+      "grip": -5,
+      "speed": 10
+    },
+    "tags": [
+      "drag"
+    ],
+    "slot": "ecu"
+  },
+  {
+    "id": "forged_piston",
+    "name": "Forged Piston",
+    "category": "Piston",
+    "price": 7500,
+    "required_research": "forged_piston",
+    "stat_modifiers": {
+      "power": 10,
+      "reliability": 15
+    },
+    "tags": [
+      "engine"
+    ],
+    "slot": "piston"
+  },
+  {
+    "id": "race_piston",
+    "name": "Race Piston",
+    "category": "Piston",
+    "price": 9500,
+    "required_research": "forged_piston",
+    "stat_modifiers": {
+      "power": 25,
+      "reliability": -8,
+      "speed": 12
+    },
+    "tags": [
+      "engine",
+      "race"
+    ],
+    "slot": "piston"
+  },
+  {
+    "id": "rally_suspension",
+    "name": "Rally Suspension",
+    "category": "Suspension",
+    "price": 4500,
+    "required_research": "rally_suspension",
+    "stat_modifiers": {
+      "offroad": 20,
+      "suspension": 25,
+      "handling": 10,
+      "reliability": 5
+    },
+    "tags": [
+      "rally",
+      "suspension"
+    ],
+    "slot": "suspension"
+  },
+  {
+    "id": "race_suspension",
+    "name": "Race Suspension",
+    "category": "Suspension",
+    "price": 6500,
+    "required_research": "rally_suspension",
+    "stat_modifiers": {
+      "grip": 20,
+      "handling": 18,
+      "suspension": 12,
+      "offroad": -10
+    },
+    "tags": [
+      "race",
+      "suspension"
+    ],
+    "slot": "suspension"
+  },
+  {
+    "id": "street_tire",
+    "name": "Street Tire",
+    "category": "Tire",
+    "price": 1800,
+    "required_research": "",
+    "stat_modifiers": {
+      "grip": 10,
+      "handling": 5
+    },
+    "tags": [
+      "street"
+    ],
+    "slot": "tire"
+  },
+  {
+    "id": "gravel_tire",
+    "name": "Gravel Tire",
+    "category": "Tire",
+    "price": 3000,
+    "required_research": "rally_suspension",
+    "stat_modifiers": {
+      "offroad": 40,
+      "suspension": 10,
+      "grip": -15
+    },
+    "tags": [
+      "rally"
+    ],
+    "slot": "tire"
+  },
+  {
+    "id": "slick_tire",
+    "name": "Slick Tire",
+    "category": "Tire",
+    "price": 4200,
+    "required_research": "sport_ecu",
+    "stat_modifiers": {
+      "grip": 35,
+      "handling": 12,
+      "offroad": -20
+    },
+    "tags": [
+      "race"
+    ],
+    "slot": "tire"
+  }
+]

@@ -1,0 +1,5 @@
+[
+{"id":"falcon_e1","name":"Falcon E1","brand":"Falcon Motors","category":"Economy","class":"E","price":15000,"drivetrain":"FWD","base_stats":{"power":75,"torque":80,"weight":920,"reliability":80,"grip":45,"offroad":20,"aero":10,"launch":35,"drift":25,"cooling":40,"handling":45,"speed":70,"suspension":35}},
+{"id":"falcon_rs","name":"Falcon RS","brand":"Falcon Motors","category":"Sport Compact","class":"D","price":45000,"drivetrain":"RWD","base_stats":{"power":160,"torque":150,"weight":1080,"reliability":72,"grip":62,"offroad":18,"aero":25,"launch":55,"drift":60,"cooling":55,"handling":65,"speed":145,"suspension":50}},
+{"id":"thunder_evo","name":"Thunder Evo","brand":"Thunder Works","category":"Rally Base","class":"C","price":85000,"drivetrain":"AWD","base_stats":{"power":220,"torque":260,"weight":1280,"reliability":76,"grip":58,"offroad":72,"aero":32,"launch":62,"drift":38,"cooling":68,"handling":68,"speed":160,"suspension":70}}
+]

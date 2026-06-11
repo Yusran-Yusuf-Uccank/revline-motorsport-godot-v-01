@@ -1,0 +1,142 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/Main.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/ui/mockup_background.png" id="2"]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="MockupBackground" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("2")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="DarkOverlay" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0, 0, 0, 0.45)
+
+[node name="Root" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = -16.0
+offset_bottom = -16.0
+
+[node name="Sidebar" type="VBoxContainer" parent="Root"]
+layout_mode = 2
+custom_minimum_size = Vector2(280, 0)
+
+[node name="Title" type="Label" parent="Root/Sidebar"]
+layout_mode = 2
+text = "REVLINE MOTORSPORT"
+
+[node name="Stats" type="RichTextLabel" parent="Root/Sidebar"]
+layout_mode = 2
+custom_minimum_size = Vector2(260, 150)
+bbcode_enabled = true
+text = "Stats"
+
+[node name="SpeedRow" type="HBoxContainer" parent="Root/Sidebar"]
+layout_mode = 2
+
+[node name="X1" type="Button" parent="Root/Sidebar/SpeedRow"]
+layout_mode = 2
+text = "x1"
+
+[node name="X2" type="Button" parent="Root/Sidebar/SpeedRow"]
+layout_mode = 2
+text = "x2"
+
+[node name="X4" type="Button" parent="Root/Sidebar/SpeedRow"]
+layout_mode = 2
+text = "x4"
+
+[node name="X8" type="Button" parent="Root/Sidebar/SpeedRow"]
+layout_mode = 2
+text = "x8"
+
+[node name="Save" type="Button" parent="Root/Sidebar"]
+layout_mode = 2
+text = "Save Game"
+
+[node name="Load" type="Button" parent="Root/Sidebar"]
+layout_mode = 2
+text = "Load Game"
+
+[node name="Tabs" type="TabContainer" parent="Root"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Workshop" type="VBoxContainer" parent="Root/Tabs"]
+layout_mode = 2
+
+[node name="WorkshopTitle" type="Label" parent="Root/Tabs/Workshop"]
+layout_mode = 2
+text = "Workshop Jobs"
+
+[node name="JobList" type="VBoxContainer" parent="Root/Tabs/Workshop"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Research" type="VBoxContainer" parent="Root/Tabs"]
+layout_mode = 2
+
+[node name="ResearchTitle" type="Label" parent="Root/Tabs/Research"]
+layout_mode = 2
+text = "Research Tree"
+
+[node name="ActiveResearch" type="Label" parent="Root/Tabs/Research"]
+layout_mode = 2
+text = "No active research"
+
+[node name="ResearchList" type="VBoxContainer" parent="Root/Tabs/Research"]
+layout_mode = 2
+
+[node name="Car Build" type="VBoxContainer" parent="Root/Tabs"]
+layout_mode = 2
+
+[node name="CarTitle" type="Label" parent="Root/Tabs/Car Build"]
+layout_mode = 2
+text = "Car Build"
+
+[node name="CarStats" type="RichTextLabel" parent="Root/Tabs/Car Build"]
+layout_mode = 2
+custom_minimum_size = Vector2(500, 260)
+bbcode_enabled = true
+
+[node name="PartList" type="VBoxContainer" parent="Root/Tabs/Car Build"]
+layout_mode = 2
+
+[node name="Race" type="VBoxContainer" parent="Root/Tabs"]
+layout_mode = 2
+
+[node name="RaceTitle" type="Label" parent="Root/Tabs/Race"]
+layout_mode = 2
+text = "Championship"
+
+[node name="RaceList" type="VBoxContainer" parent="Root/Tabs/Race"]
+layout_mode = 2
+
+[node name="Log" type="RichTextLabel" parent="Root"]
+layout_mode = 2
+custom_minimum_size = Vector2(330, 0)
+bbcode_enabled = true
+text = "Log"
